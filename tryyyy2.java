@@ -1,0 +1,18 @@
+
+public class tryyyy2 {
+
+    public static void main(String[] args) {
+        int a[] = new int[3];
+        a[0] = (1);
+        a[1] = (2);
+        a[2] = (3);
+        int count = 0;
+        for (int i = 0; i < a.length; i++) {
+            System.out.println(a[i]);
+            count++;
+        }
+        if (a.length == count) {
+            System.out.println(a.length);
+        }
+    }
+}
