@@ -17,7 +17,7 @@ public class test36 {
         list.add(u1);
         list.add(u2);
         list.add(u3);
-        int flag = sb(list, "otto");
+        int flag = sb(list, "nmsl");
         if (flag != -1) {
             test361 love = list.get(flag);
             System.out.println(love.getUsername());
